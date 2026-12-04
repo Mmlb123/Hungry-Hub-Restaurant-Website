@@ -8,7 +8,7 @@ A responsive 4-page fast-food website (Home, Menu, About Us, and Contact Us) bui
 ## Technologies Used
 - HTML
 - CSS
-- 
+  
 ## Group Members
 1. Muhammad (26F-0659)
 2. Rohan Mahmood (26F-0729)
